@@ -1,0 +1,2 @@
+# Longtrade-AI
+
