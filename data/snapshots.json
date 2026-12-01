@@ -1,0 +1,18 @@
+{
+  "savedAt": 1796014779861,
+  "solUsd": 0,
+  "status": {
+    "dexscreener": "init",
+    "geckoNewPools": "init",
+    "geckoTrending": "init",
+    "geckoTopPools": "init",
+    "birdeye": "init",
+    "solanaStreaming": "connecting",
+    "pump": "init",
+    "solanaRpcWs": "disabled: set SOLANA_PROGRAM_IDS in .env",
+    "solanaRpcEvents": 0,
+    "solanaRpcLastEventAt": null,
+    "solUsd": 0
+  },
+  "pairs": []
+}
